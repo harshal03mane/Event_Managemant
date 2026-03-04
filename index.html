@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EventBridge – Event Marketplace</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="eb-home">
+    <!-- Navigation -->
+    <header class="eb-header">
+      <nav class="eb-nav">
+        <div class="eb-nav-left">
+          <div class="eb-logo">
+            <div class="eb-logo-mark">EB</div>
+            <div class="eb-logo-text">
+              <span class="eb-logo-title">EventBridge</span>
+              <span class="eb-logo-subtitle">Event Marketplace</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="eb-nav-center">
+          <div class="eb-nav-search">
+            <span class="eb-icon eb-icon-search"></span>
+            <input
+              type="text"
+              placeholder="Search services, vendors, or cities"
+              aria-label="Search services or vendors"
+            />
+          </div>
+
+          <ul class="eb-nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li class="eb-nav-dropdown">
+              <button class="eb-nav-dropdown-toggle" type="button">
+                Categories
+                <span class="eb-icon eb-icon-chevron"></span>
+              </button>
+              <div class="eb-nav-dropdown-menu">
+                <a href="category-event-planning.html">Event Planning</a>
+                <a href="category-catering.html">Catering &amp; Food</a>
+                <a href="category.html">Decorations</a>
+                <a href="category-photography.html">Photography</a>
+                <a href="category-entertainment.html">Entertainment</a>
+                <a href="category-venues.html">Venues</a>
+                <a href="category-equipment.html">Equipment Rentals</a>
+                <a href="category-cakes.html">Cakes &amp; Invitations</a>
+              </div>
+            </li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="eb-nav-right">
+          <button class="eb-btn eb-btn-ghost" data-auth="login">Login</button>
+        </div>
+
+        <button class="eb-nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="eb-hero">
+        <div class="eb-hero-bg-gradient"></div>
+        <div class="eb-hero-inner">
+          <div class="eb-hero-content">
+            <div class="eb-badge">
+              <span class="eb-badge-dot"></span>
+              Trusted by event planners & vendors
+            </div>
+            <h1>Plan Your Perfect Event with Trusted Vendors</h1>
+            <p>
+              Discover curated event professionals for weddings, corporate
+              events, parties, and more. Compare services, read real reviews,
+              and book seamlessly on one modern platform.
+            </p>
+
+            <div class="eb-hero-actions">
+              <button class="eb-btn eb-btn-primary">
+                Explore Services
+              </button>
+            </div>
+
+            <div class="eb-hero-search-card glass-card">
+              <div class="eb-hero-search-row">
+                <div class="eb-hero-search-field">
+                  <label>What do you need?</label>
+                  <input
+                    type="text"
+                    placeholder="e.g. Wedding planner, caterer, photographer"
+                  />
+                </div>
+                <div class="eb-hero-search-field">
+                  <label>Location</label>
+                  <input type="text" placeholder="City, venue, or area" />
+                </div>
+                <button class="eb-btn eb-btn-gradient">
+                  <span class="eb-icon eb-icon-search"></span>
+                  Search Vendors
+                </button>
+              </div>
+              <div class="eb-hero-search-tags">
+                <span>Popular:</span>
+                <button>Wedding</button>
+                <button>Corporate Event</button>
+                <button>Birthday</button>
+                <button>Concert</button>
+              </div>
+            </div>
+
+            <div class="eb-hero-metrics">
+              <div>
+                <h3>5k+</h3>
+                <p>Verified vendors</p>
+              </div>
+              <div>
+                <h3>20k+</h3>
+                <p>Events planned</p>
+              </div>
+              <div>
+                <h3>4.9 / 5</h3>
+                <p>Average rating</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="eb-hero-visual">
+            <div class="eb-hero-card glass-card eb-hero-card-main">
+              <div class="eb-hero-card-header">
+                <span class="eb-pill eb-pill-purple">Upcoming Event</span>
+                <span class="eb-status-dot"></span>
+              </div>
+              <h3>Corporate Gala Night</h3>
+              <p class="eb-hero-card-meta">Grand Ballroom, 24 March · 7 PM</p>
+              <div class="eb-hero-card-stats">
+                <div>
+                  <span class="label">Vendors booked</span>
+                  <span class="value">6</span>
+                </div>
+                <div>
+                  <span class="label">Guests</span>
+                  <span class="value">320</span>
+                </div>
+                <div>
+                  <span class="label">Budget</span>
+                  <span class="value">$24,500</span>
+                </div>
+              </div>
+              <div class="eb-hero-vendor-avatars">
+                <div class="avatar avatar-1"></div>
+                <div class="avatar avatar-2"></div>
+                <div class="avatar avatar-3"></div>
+                <span>+12 vendors shortlisted</span>
+              </div>
+            </div>
+
+            <div class="eb-hero-card glass-card eb-hero-card-secondary">
+              <div class="eb-hero-card-row">
+                <div>
+                  <p class="label">This week</p>
+                  <p class="value">38 new requests</p>
+                </div>
+                <div>
+                  <p class="label">Vendor response time</p>
+                  <p class="value">⟨ 15 mins</p>
+                </div>
+              </div>
+              <div class="eb-hero-progress">
+                <div class="eb-hero-progress-bar">
+                  <span style="width: 72%"></span>
+                </div>
+                <p>72% of events get confirmed within 24 hours.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About / Services Intro -->
+      <section id="about" class="eb-section eb-section-muted">
+        <div class="eb-section-inner eb-section-split">
+          <div>
+            <h2>Everything you need to host memorable events</h2>
+            <p>
+              EventBridge connects you with verified event professionals across
+              planning, catering, venues, and more. Compare options, manage
+              bookings, and keep everything in one beautifully designed
+              dashboard.
+            </p>
+          </div>
+          <div class="eb-highlight-cards">
+            <div class="glass-card eb-highlight-card">
+              <span class="eb-pill eb-pill-teal">For Hosts</span>
+              <h3>Plan with confidence</h3>
+              <p>
+                Discover trusted vendors backed by transparent pricing and real
+                customer reviews.
+              </p>
+            </div>
+            <div class="glass-card eb-highlight-card">
+              <span class="eb-pill eb-pill-pink">For Vendors</span>
+              <h3>Grow your business</h3>
+              <p>
+                Showcase your work, receive qualified leads, and get paid
+                securely on time.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service Categories -->
+      <section id="categories" class="eb-section">
+        <div class="eb-section-inner">
+          <div class="eb-section-header">
+            <h2>Browse by Service Category</h2>
+            <p>
+              From intimate gatherings to large-scale productions, find the
+              right experts for every detail.
+            </p>
+          </div>
+
+          <div class="eb-grid eb-grid-categories">
+            <article class="glass-card eb-category-card">
+              <div class="eb-category-icon eb-category-icon-purple">
+                <span class="eb-icon"></span>
+              </div>
+              <h3>Event Planning</h3>
+              <p>End-to-end planning for weddings, corporates, and more.</p>
+            </article>
+
+            <article class="glass-card eb-category-card">
+              <div class="eb-category-icon eb-category-icon-teal">
+                <span class="eb-icon"></span>
+              </div>
+              <h3>Catering &amp; Food</h3>
+              <p>Curated menus, live counters, and premium catering teams.</p>
+            </article>
+
+            <article class="glass-card eb-category-card">
+              <div class="eb-category-icon eb-category-icon-pink">
+                <span class="eb-icon"></span>
+              </div>
+              <h3>Decorations</h3>
+              <p>Stylish decor, floral designs, and thematic experiences.</p>
+            </article>
+
+            <article class="glass-card eb-category-card">
+              <div class="eb-category-icon eb-category-icon-purple">
+                <span class="eb-icon"></span>
+              </div>
+              <h3>Photography</h3>
+              <p>Capture every moment with pro photo &amp; video teams.</p>
+            </article>
+
+            <article class="glass-card eb-category-card">
+              <div class="eb-category-icon eb-category-icon-teal">
+                <span class="eb-icon"></span>
+              </div>
+              <h3>Entertainment</h3>
+              <p>Bands, DJs, performers, and interactive experiences.</p>
+            </article>
+
+            <article class="glass-card eb-category-card">
+              <div class="eb-category-icon eb-category-icon-pink">
+                <span class="eb-icon"></span>
+              </div>
+              <h3>Venues</h3>
+              <p>Banquet halls, resorts, rooftops, and unique spaces.</p>
+            </article>
+
+            <article class="glass-card eb-category-card">
+              <div class="eb-category-icon eb-category-icon-purple">
+                <span class="eb-icon"></span>
+              </div>
+              <h3>Equipment Rentals</h3>
+              <p>Lights, sound, staging, and event technology.</p>
+            </article>
+
+            <article class="glass-card eb-category-card">
+              <div class="eb-category-icon eb-category-icon-teal">
+                <span class="eb-icon"></span>
+              </div>
+              <h3>Cakes &amp; Invitations</h3>
+              <p>Bespoke cakes, invites, and gifting for any occasion.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Vendors -->
+      <section id="services" class="eb-section eb-section-muted">
+        <div class="eb-section-inner">
+          <div class="eb-section-header">
+            <h2>Featured Vendors</h2>
+            <p>
+              Handpicked professionals delivering consistently outstanding
+              experiences.
+            </p>
+          </div>
+
+          <div class="eb-grid eb-grid-vendors">
+            <article class="glass-card eb-vendor-card">
+              <div class="eb-vendor-image vendor-1"></div>
+              <div class="eb-vendor-body">
+                <div class="eb-vendor-chip">Wedding Planning</div>
+                <h3>Lumina Events Co.</h3>
+                <p class="eb-vendor-location">Mumbai · 120+ events</p>
+                <div class="eb-vendor-meta">
+                  <div class="eb-rating">
+                    ★★★★☆ <span>4.8</span>
+                  </div>
+                  <span class="eb-price">From $1,200</span>
+                </div>
+                <button class="eb-btn eb-btn-outline">View Profile</button>
+              </div>
+            </article>
+
+            <article class="glass-card eb-vendor-card">
+              <div class="eb-vendor-image vendor-2"></div>
+              <div class="eb-vendor-body">
+                <div class="eb-vendor-chip">Catering &amp; Food</div>
+                <h3>Epicurean Table</h3>
+                <p class="eb-vendor-location">Bengaluru · 80+ events</p>
+                <div class="eb-vendor-meta">
+                  <div class="eb-rating">
+                    ★★★★★ <span>5.0</span>
+                  </div>
+                  <span class="eb-price">From $900</span>
+                </div>
+                <button class="eb-btn eb-btn-outline">View Profile</button>
+              </div>
+            </article>
+
+            <article class="glass-card eb-vendor-card">
+              <div class="eb-vendor-image vendor-3"></div>
+              <div class="eb-vendor-body">
+                <div class="eb-vendor-chip">Photography</div>
+                <h3>Frame &amp; Story Studio</h3>
+                <p class="eb-vendor-location">Delhi · 150+ events</p>
+                <div class="eb-vendor-meta">
+                  <div class="eb-rating">
+                    ★★★★☆ <span>4.7</span>
+                  </div>
+                  <span class="eb-price">From $650</span>
+                </div>
+                <button class="eb-btn eb-btn-outline">View Profile</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section class="eb-section">
+        <div class="eb-section-inner">
+          <div class="eb-section-header">
+            <h2>How EventBridge Works</h2>
+            <p>Three simple steps to bring your event vision to life.</p>
+          </div>
+
+          <div class="eb-grid eb-grid-steps">
+            <article class="glass-card eb-step-card">
+              <div class="eb-step-icon">1</div>
+              <h3>Search Vendors</h3>
+              <p>
+                Tell us about your event and explore curated vendors that match
+                your style, budget, and location.
+              </p>
+            </article>
+
+            <article class="glass-card eb-step-card">
+              <div class="eb-step-icon">2</div>
+              <h3>Compare Services</h3>
+              <p>
+                Review portfolios, compare transparent pricing, and read
+                verified reviews from past clients.
+              </p>
+            </article>
+
+            <article class="glass-card eb-step-card">
+              <div class="eb-step-icon">3</div>
+              <h3>Book Your Event</h3>
+              <p>
+                Secure your date, manage payments, and keep track of every
+                detail in one elegant dashboard.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews -->
+      <section id="reviews" class="eb-section eb-section-muted">
+        <div class="eb-section-inner">
+          <div class="eb-section-header">
+            <h2>Loved by Hosts &amp; Vendors</h2>
+            <p>Real stories from people who planned unforgettable events.</p>
+          </div>
+
+          <div class="eb-grid eb-grid-reviews">
+            <article class="glass-card eb-review-card">
+              <div class="eb-review-header">
+                <div class="eb-review-avatar avatar-1"></div>
+                <div>
+                  <h3>Ananya Sharma</h3>
+                  <p>Wedding in Jaipur</p>
+                </div>
+              </div>
+              <div class="eb-rating eb-rating-large">
+                ★★★★★ <span>5.0</span>
+              </div>
+              <p>
+                “EventBridge made planning our destination wedding feel
+                effortless. Every vendor was professional and truly invested in
+                our day.”
+              </p>
+            </article>
+
+            <article class="glass-card eb-review-card">
+              <div class="eb-review-header">
+                <div class="eb-review-avatar avatar-2"></div>
+                <div>
+                  <h3>Rahul Mehta</h3>
+                  <p>Corporate offsite</p>
+                </div>
+              </div>
+              <div class="eb-rating eb-rating-large">
+                ★★★★☆ <span>4.8</span>
+              </div>
+              <p>
+                “We booked everything from venue to AV through EventBridge. The
+                platform saved us hours of coordination.”
+              </p>
+            </article>
+
+            <article class="glass-card eb-review-card">
+              <div class="eb-review-header">
+                <div class="eb-review-avatar avatar-3"></div>
+                <div>
+                  <h3>Studio Aura</h3>
+                  <p>Photography Vendor</p>
+                </div>
+              </div>
+              <div class="eb-rating eb-rating-large">
+                ★★★★★ <span>5.0</span>
+              </div>
+              <p>
+                “As a vendor, EventBridge brings us serious, well-matched
+                leads. Our calendar is busier than ever.”
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action for Vendors -->
+      <section class="eb-section eb-section-cta">
+        <div class="eb-section-inner eb-cta-inner glass-card">
+          <div>
+            <h2>Are You an Event Vendor?</h2>
+            <p>
+              Join EventBridge to reach thousands of hosts actively planning
+              events in your city. Build a beautiful profile, showcase your
+              work, and get booked with ease.
+            </p>
+          </div>
+          <div class="eb-cta-actions">
+            <button class="eb-btn eb-btn-light">Join as Vendor</button>
+            <p>No listing fees · Cancel anytime</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Auth Modal Overlay -->
+    <div class="eb-auth-overlay" id="auth-overlay" hidden>
+      <div class="eb-auth-backdrop" data-auth-close></div>
+      <div class="eb-auth-modal">
+        <div class="eb-auth-card glass-card">
+          <button class="eb-auth-close" type="button" data-auth-close aria-label="Close">
+            ×
+          </button>
+          <header class="eb-auth-header">
+            <h2 id="auth-title">Login</h2>
+            <p id="auth-subtitle">Access your EventBridge account.</p>
+          </header>
+
+          <form class="eb-auth-form eb-auth-form-login" data-auth-panel="login" action="#" method="post">
+            <div class="eb-auth-field">
+              <label for="login-email">Email</label>
+              <input
+                id="login-email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="eb-auth-field">
+              <div class="eb-auth-label-row">
+                <label for="login-password">Password</label>
+                <button type="button" class="eb-auth-link">Forgot password?</button>
+              </div>
+              <input
+                id="login-password"
+                name="password"
+                type="password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+
+            <div class="eb-auth-field eb-auth-checkbox">
+              <label>
+                <input type="checkbox" name="remember" />
+                <span>Keep me signed in</span>
+              </label>
+            </div>
+
+            <button class="eb-btn eb-btn-gradient eb-auth-submit" type="submit">
+              Login
+            </button>
+
+            <div class="eb-auth-divider">
+              <span></span>
+              <p>or continue with</p>
+              <span></span>
+            </div>
+
+            <div class="eb-auth-social">
+              <button type="button">Google</button>
+              <button type="button">LinkedIn</button>
+            </div>
+
+            <p class="eb-auth-alt">
+              New to EventBridge?
+              <button
+                type="button"
+                class="eb-auth-link"
+                data-auth-switch="signup"
+              >
+                Create an account
+              </button>
+            </p>
+          </form>
+
+          <form
+            class="eb-auth-form eb-auth-form-signup"
+            data-auth-panel="signup"
+            action="#"
+            method="post"
+          >
+            <div class="eb-auth-grid">
+              <div class="eb-auth-field">
+                <label for="signup-name">Full name</label>
+                <input
+                  id="signup-name"
+                  name="full-name"
+                  type="text"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div class="eb-auth-field">
+                <label for="signup-company">Company (optional)</label>
+                <input
+                  id="signup-company"
+                  name="company"
+                  type="text"
+                  placeholder="Brand or business name"
+                />
+              </div>
+            </div>
+
+            <div class="eb-auth-field">
+              <label for="signup-email-modal">Email</label>
+              <input
+                id="signup-email-modal"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="eb-auth-grid">
+              <div class="eb-auth-field">
+                <label for="signup-password-modal">Password</label>
+                <input
+                  id="signup-password-modal"
+                  name="password"
+                  type="password"
+                  placeholder="Create a strong password"
+                  required
+                />
+              </div>
+              <div class="eb-auth-field">
+                <label for="signup-confirm-modal">Confirm password</label>
+                <input
+                  id="signup-confirm-modal"
+                  name="confirm-password"
+                  type="password"
+                  placeholder="Re-enter your password"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="eb-auth-field">
+              <label for="signup-city-modal">Primary city</label>
+              <input
+                id="signup-city-modal"
+                name="city"
+                type="text"
+                placeholder="Your city"
+              />
+            </div>
+
+            <div class="eb-auth-field eb-auth-checkbox">
+              <label>
+                <input type="checkbox" name="terms" required />
+                <span>
+                  I agree to the
+                  <span class="eb-auth-link">Terms</span> and
+                  <span class="eb-auth-link">Privacy Policy</span>.
+                </span>
+              </label>
+            </div>
+
+            <button class="eb-btn eb-btn-gradient eb-auth-submit" type="submit">
+              Create Account
+            </button>
+
+            <div class="eb-auth-divider">
+              <span></span>
+              <p>or sign up with</p>
+              <span></span>
+            </div>
+
+            <div class="eb-auth-social">
+              <button type="button">Google</button>
+              <button type="button">LinkedIn</button>
+            </div>
+
+            <p class="eb-auth-alt">
+              Already have an account?
+              <button
+                type="button"
+                class="eb-auth-link"
+                data-auth-switch="login"
+              >
+                Login
+              </button>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="eb-footer">
+      <div class="eb-footer-inner">
+        <div class="eb-footer-column">
+          <div class="eb-logo">
+            <div class="eb-logo-mark">EB</div>
+            <div class="eb-logo-text">
+              <span class="eb-logo-title">EventBridge</span>
+              <span class="eb-logo-subtitle">Event Marketplace</span>
+            </div>
+          </div>
+          <p>
+            EventBridge is a modern marketplace connecting hosts with trusted
+            event vendors to create memorable experiences.
+          </p>
+        </div>
+
+        <div class="eb-footer-column">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="eb-footer-column">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="category-event-planning.html">Event Planning</a></li>
+            <li><a href="category-catering.html">Catering &amp; Food</a></li>
+            <li><a href="category.html">Decorations</a></li>
+            <li><a href="category-photography.html">Photography</a></li>
+            <li><a href="category-venues.html">Venues</a></li>
+          </ul>
+        </div>
+
+        <div class="eb-footer-column">
+          <h4>Contact</h4>
+          <ul class="eb-footer-contact">
+            <li>Email: hello@eventbridge.io</li>
+            <li>Phone: +91 98765 43210</li>
+            <li>Mon–Fri · 9:00 AM – 7:00 PM</li>
+          </ul>
+          <div class="eb-footer-social">
+            <button aria-label="Visit EventBridge on Facebook">f</button>
+            <button aria-label="Visit EventBridge on Instagram">in</button>
+            <button aria-label="Visit EventBridge on Twitter">x</button>
+          </div>
+        </div>
+      </div>
+      <div class="eb-footer-bottom">
+        <p>© <span id="year"></span> EventBridge. All rights reserved.</p>
+        <div class="eb-footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Support</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+

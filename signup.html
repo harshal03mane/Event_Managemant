@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up – EventBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="eb-auth-body">
+    <!-- Navigation -->
+    <header class="eb-header">
+      <nav class="eb-nav">
+        <div class="eb-nav-left">
+          <a href="index.html" class="eb-logo">
+            <div class="eb-logo-mark">EB</div>
+            <div class="eb-logo-text">
+              <span class="eb-logo-title">EventBridge</span>
+              <span class="eb-logo-subtitle">Event Marketplace</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="eb-nav-center">
+          <div class="eb-nav-search">
+            <span class="eb-icon eb-icon-search"></span>
+            <input
+              type="text"
+              placeholder="Search services, vendors, or cities"
+              aria-label="Search services or vendors"
+            />
+          </div>
+
+          <ul class="eb-nav-links">
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li class="eb-nav-dropdown">
+              <button class="eb-nav-dropdown-toggle" type="button">
+                Categories
+                <span class="eb-icon eb-icon-chevron"></span>
+              </button>
+              <div class="eb-nav-dropdown-menu">
+                <a href="category-event-planning.html">Event Planning</a>
+                <a href="category-catering.html">Catering &amp; Food</a>
+                <a href="category.html">Decorations</a>
+                <a href="category-photography.html">Photography</a>
+                <a href="category-entertainment.html">Entertainment</a>
+                <a href="category-venues.html">Venues</a>
+                <a href="category-equipment.html">Equipment Rentals</a>
+                <a href="category-cakes.html">Cakes &amp; Invitations</a>
+              </div>
+            </li>
+            <li><a href="index.html#reviews">Reviews</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="eb-nav-right">
+          <a href="index.html" class="eb-btn eb-btn-ghost">Login</a>
+        </div>
+
+        <button class="eb-nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main class="eb-auth-page">
+      <div class="eb-auth-layout">
+        <main class="eb-auth-main">
+          <div class="eb-auth-card glass-card">
+            <header class="eb-auth-header">
+              <h2>Create Account</h2>
+              <p>Start planning or accepting event bookings.</p>
+            </header>
+
+            <form class="eb-auth-form" action="#" method="post">
+              <div class="eb-auth-grid">
+                <div class="eb-auth-field">
+                  <label for="full-name">Full name</label>
+                  <input
+                    id="full-name"
+                    name="full-name"
+                    type="text"
+                    placeholder="Enter your name"
+                    required
+                  />
+                </div>
+
+                <div class="eb-auth-field">
+                  <label for="company">Company (optional)</label>
+                  <input
+                    id="company"
+                    name="company"
+                    type="text"
+                    placeholder="Brand or business name"
+                  />
+                </div>
+              </div>
+
+              <div class="eb-auth-field">
+                <label for="signup-email">Email</label>
+                <input
+                  id="signup-email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+              <div class="eb-auth-grid">
+                <div class="eb-auth-field">
+                  <label for="signup-password">Password</label>
+                  <input
+                    id="signup-password"
+                    name="password"
+                    type="password"
+                    placeholder="Create a strong password"
+                    required
+                  />
+                </div>
+                <div class="eb-auth-field">
+                  <label for="signup-confirm">Confirm password</label>
+                  <input
+                    id="signup-confirm"
+                    name="confirm-password"
+                    type="password"
+                    placeholder="Re-enter your password"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="eb-auth-field">
+                <label for="city">Primary city</label>
+                <input
+                  id="city"
+                  name="city"
+                  type="text"
+                  placeholder="Your city"
+                />
+              </div>
+
+              <div class="eb-auth-field eb-auth-checkbox">
+                <label>
+                  <input type="checkbox" name="terms" required />
+                  <span>
+                    I agree to the
+                    <a href="#" class="eb-auth-link">Terms</a> and
+                    <a href="#" class="eb-auth-link">Privacy Policy</a>.
+                  </span>
+                </label>
+              </div>
+
+              <button class="eb-btn eb-btn-gradient eb-auth-submit" type="submit">
+                Create Account
+              </button>
+
+              <div class="eb-auth-divider">
+                <span></span>
+                <p>or sign up with</p>
+                <span></span>
+              </div>
+
+              <div class="eb-auth-social">
+                <button type="button">Google</button>
+                <button type="button">LinkedIn</button>
+              </div>
+
+              <p class="eb-auth-alt">
+                Already have an account?
+                <a href="login.html" class="eb-auth-link">Login</a>
+              </p>
+            </form>
+          </div>
+
+          <p class="eb-auth-footer">
+            EventBridge is currently in beta. You may receive early product
+            updates and feature invites.
+          </p>
+        </main>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+

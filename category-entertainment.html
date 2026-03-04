@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entertainment – EventBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation -->
+    <header class="eb-header">
+      <nav class="eb-nav">
+        <div class="eb-nav-left">
+          <a href="index.html" class="eb-logo">
+            <div class="eb-logo-mark">EB</div>
+            <div class="eb-logo-text">
+              <span class="eb-logo-title">EventBridge</span>
+              <span class="eb-logo-subtitle">Event Marketplace</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="eb-nav-center">
+          <div class="eb-nav-search">
+            <span class="eb-icon eb-icon-search"></span>
+            <input
+              type="text"
+              placeholder="Search services, vendors, or cities"
+              aria-label="Search"
+            />
+          </div>
+
+          <ul class="eb-nav-links">
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li class="eb-nav-dropdown">
+              <button class="eb-nav-dropdown-toggle" type="button">
+                Categories
+                <span class="eb-icon eb-icon-chevron"></span>
+              </button>
+              <div class="eb-nav-dropdown-menu">
+                <a href="category.html">Decorations</a>
+                <a href="category-event-planning.html">Event Planning</a>
+                <a href="category-catering.html">Catering &amp; Food</a>
+                <a href="category-photography.html">Photography</a>
+                <a href="category-entertainment.html">Entertainment</a>
+                <a href="category-venues.html">Venues</a>
+                <a href="category-equipment.html">Equipment Rentals</a>
+                <a href="category-cakes.html">Cakes &amp; Invitations</a>
+              </div>
+            </li>
+            <li><a href="index.html#reviews">Reviews</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="eb-nav-right">
+          <a href="index.html" class="eb-btn eb-btn-ghost">Login</a>
+          <a href="signup.html" class="eb-btn eb-btn-primary">Sign Up</a>
+        </div>
+
+        <button class="eb-nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main class="eb-category-page">
+      <!-- Category Banner -->
+      <section class="eb-cat-banner">
+        <div class="eb-cat-banner-bg" style="background-image: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&q=80')"></div>
+        <div class="eb-cat-banner-overlay"></div>
+        <div class="eb-cat-banner-inner">
+          <h1>Entertainment</h1>
+          <p>
+            DJs, live bands, performers, and MCs. Elevate your event with music and entertainment.
+          </p>
+        </div>
+      </section>
+
+      <!-- Filters + Listing -->
+      <div class="eb-cat-layout">
+        <aside class="eb-cat-filters glass-card">
+          <h3>Filters</h3>
+
+          <div class="eb-filter-group">
+            <label>Location</label>
+            <input type="text" placeholder="City or area" />
+          </div>
+
+          <div class="eb-filter-group">
+            <label>Budget Range</label>
+            <select>
+              <option>Any</option>
+              <option>Under $500</option>
+              <option>$500 – $1,500</option>
+              <option>$1,500 – $5,000</option>
+              <option>Above $5,000</option>
+            </select>
+          </div>
+
+          <div class="eb-filter-group">
+            <label>Rating</label>
+            <select>
+              <option>Any</option>
+              <option>4.5+ Stars</option>
+              <option>4.0+ Stars</option>
+              <option>3.5+ Stars</option>
+            </select>
+          </div>
+
+          <div class="eb-filter-group">
+            <label>Event Type</label>
+            <select>
+              <option>All events</option>
+              <option>Wedding</option>
+              <option>Birthday</option>
+              <option>Corporate</option>
+              <option>Party</option>
+            </select>
+          </div>
+
+          <div class="eb-filter-group">
+            <label>Sort by</label>
+            <select>
+              <option>Popularity</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Rating</option>
+            </select>
+          </div>
+
+          <button class="eb-btn eb-btn-outline eb-filter-apply">Apply Filters</button>
+        </aside>
+
+        <div class="eb-cat-main">
+          <div class="eb-cat-toolbar">
+            <p class="eb-cat-count">19 vendors in Entertainment</p>
+          </div>
+
+          <div class="eb-cat-grid">
+            <article class="glass-card eb-cat-vendor-card eb-cat-vendor-featured">
+              <span class="eb-cat-badge">Top Rated Vendor</span>
+              <div class="eb-cat-vendor-gallery">
+                <div class="eb-cat-vendor-hero">
+                  <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80" alt="Concert entertainment" />
+                </div>
+                <div class="eb-cat-vendor-thumbs">
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=200&q=80" alt="" /></div>
+                </div>
+              </div>
+              <div class="eb-cat-vendor-body">
+                <div class="eb-cat-vendor-chip">Entertainment</div>
+                <h3>Beat Masters DJ</h3>
+                <p class="eb-cat-vendor-desc">
+                  Wedding and party DJs with premium sound and lighting.
+                </p>
+                <p class="eb-cat-vendor-loc">Mumbai · 180+ events</p>
+                <div class="eb-cat-vendor-meta">
+                  <span class="eb-rating">★★★★★ <strong>5.0</strong></span>
+                  <span class="eb-price">From $800</span>
+                </div>
+                <div class="eb-cat-vendor-actions">
+                  <a href="#" class="eb-btn eb-btn-outline">View Profile</a>
+                  <a href="#" class="eb-btn eb-btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass-card eb-cat-vendor-card">
+              <div class="eb-cat-vendor-gallery">
+                <div class="eb-cat-vendor-hero">
+                  <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80" alt="Live band" />
+                </div>
+                <div class="eb-cat-vendor-thumbs">
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1540039155733-2bb3dc0efc8e?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1429962710471-47b2c1c0c8b0?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=200&q=80" alt="" /></div>
+                </div>
+              </div>
+              <div class="eb-cat-vendor-body">
+                <div class="eb-cat-vendor-chip">Entertainment</div>
+                <h3>Live Wire Band</h3>
+                <p class="eb-cat-vendor-desc">
+                  Live music for weddings, corporate events, and celebrations.
+                </p>
+                <p class="eb-cat-vendor-loc">Delhi · 95+ events</p>
+                <div class="eb-cat-vendor-meta">
+                  <span class="eb-rating">★★★★☆ <strong>4.8</strong></span>
+                  <span class="eb-price">From $1,200</span>
+                </div>
+                <div class="eb-cat-vendor-actions">
+                  <a href="#" class="eb-btn eb-btn-outline">View Profile</a>
+                  <a href="#" class="eb-btn eb-btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass-card eb-cat-vendor-card eb-cat-vendor-featured">
+              <span class="eb-cat-badge">Top Rated Vendor</span>
+              <div class="eb-cat-vendor-gallery">
+                <div class="eb-cat-vendor-hero">
+                  <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=80" alt="Stage performance" />
+                </div>
+                <div class="eb-cat-vendor-thumbs">
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=200&q=80" alt="" /></div>
+                </div>
+              </div>
+              <div class="eb-cat-vendor-body">
+                <div class="eb-cat-vendor-chip">Entertainment</div>
+                <h3>Stage Pulse</h3>
+                <p class="eb-cat-vendor-desc">
+                  Performers, dancers, and MCs for high-energy events.
+                </p>
+                <p class="eb-cat-vendor-loc">Bengaluru · 110+ events</p>
+                <div class="eb-cat-vendor-meta">
+                  <span class="eb-rating">★★★★☆ <strong>4.7</strong></span>
+                  <span class="eb-price">From $650</span>
+                </div>
+                <div class="eb-cat-vendor-actions">
+                  <a href="#" class="eb-btn eb-btn-outline">View Profile</a>
+                  <a href="#" class="eb-btn eb-btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass-card eb-cat-vendor-card">
+              <div class="eb-cat-vendor-gallery">
+                <div class="eb-cat-vendor-hero">
+                  <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80" alt="Sound and lights" />
+                </div>
+                <div class="eb-cat-vendor-thumbs">
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1540039155733-2bb3dc0efc8e?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1429962710471-47b2c1c0c8b0?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=200&q=80" alt="" /></div>
+                </div>
+              </div>
+              <div class="eb-cat-vendor-body">
+                <div class="eb-cat-vendor-chip">Entertainment</div>
+                <h3>Sound &amp; Lights Co.</h3>
+                <p class="eb-cat-vendor-desc">
+                  Full production: sound, lighting, and visual effects.
+                </p>
+                <p class="eb-cat-vendor-loc">Hyderabad · 70+ events</p>
+                <div class="eb-cat-vendor-meta">
+                  <span class="eb-rating">★★★★☆ <strong>4.6</strong></span>
+                  <span class="eb-price">From $950</span>
+                </div>
+                <div class="eb-cat-vendor-actions">
+                  <a href="#" class="eb-btn eb-btn-outline">View Profile</a>
+                  <a href="#" class="eb-btn eb-btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass-card eb-cat-vendor-card">
+              <div class="eb-cat-vendor-gallery">
+                <div class="eb-cat-vendor-hero">
+                  <img src="https://images.unsplash.com/photo-1540039155733-2bb3dc0efc8e?w=800&q=80" alt="Party entertainment" />
+                </div>
+                <div class="eb-cat-vendor-thumbs">
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1429962710471-47b2c1c0c8b0?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=200&q=80" alt="" /></div>
+                </div>
+              </div>
+              <div class="eb-cat-vendor-body">
+                <div class="eb-cat-vendor-chip">Entertainment</div>
+                <h3>Party Starters</h3>
+                <p class="eb-cat-vendor-desc">
+                  DJs and hosts that keep the dance floor packed all night.
+                </p>
+                <p class="eb-cat-vendor-loc">Pune · 85+ events</p>
+                <div class="eb-cat-vendor-meta">
+                  <span class="eb-rating">★★★★★ <strong>4.9</strong></span>
+                  <span class="eb-price">From $550</span>
+                </div>
+                <div class="eb-cat-vendor-actions">
+                  <a href="#" class="eb-btn eb-btn-outline">View Profile</a>
+                  <a href="#" class="eb-btn eb-btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass-card eb-cat-vendor-card">
+              <div class="eb-cat-vendor-gallery">
+                <div class="eb-cat-vendor-hero">
+                  <img src="https://images.unsplash.com/photo-1429962710471-47b2c1c0c8b0?w=800&q=80" alt="Event entertainment" />
+                </div>
+                <div class="eb-cat-vendor-thumbs">
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=200&q=80" alt="" /></div>
+                  <div class="eb-cat-thumb"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=200&q=80" alt="" /></div>
+                </div>
+              </div>
+              <div class="eb-cat-vendor-body">
+                <div class="eb-cat-vendor-chip">Entertainment</div>
+                <h3>Encore Entertainment</h3>
+                <p class="eb-cat-vendor-desc">
+                  Bands, solo artists, and specialty acts for any occasion.
+                </p>
+                <p class="eb-cat-vendor-loc">Mumbai · 140+ events</p>
+                <div class="eb-cat-vendor-meta">
+                  <span class="eb-rating">★★★★☆ <strong>4.8</strong></span>
+                  <span class="eb-price">From $1,000</span>
+                </div>
+                <div class="eb-cat-vendor-actions">
+                  <a href="#" class="eb-btn eb-btn-outline">View Profile</a>
+                  <a href="#" class="eb-btn eb-btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <nav class="eb-cat-pagination" aria-label="Vendor list pagination">
+            <button class="eb-pagination-btn" disabled>Previous</button>
+            <button class="eb-pagination-btn eb-pagination-active">1</button>
+            <button class="eb-pagination-btn">2</button>
+            <button class="eb-pagination-btn">3</button>
+            <button class="eb-pagination-btn">Next</button>
+          </nav>
+        </div>
+      </div>
+
+      <section class="eb-section eb-cat-reviews">
+        <div class="eb-section-inner">
+          <div class="eb-section-header">
+            <h2>What Customers Say About Entertainment Vendors</h2>
+            <p>Real reviews from hosts who booked entertainment through EventBridge.</p>
+          </div>
+
+          <div class="eb-grid eb-grid-reviews eb-cat-reviews-grid">
+            <article class="glass-card eb-review-card">
+              <div class="eb-review-header">
+                <div class="eb-review-avatar avatar-1"></div>
+                <div>
+                  <h3>Priya K.</h3>
+                  <p>Wedding · Beat Masters DJ</p>
+                </div>
+              </div>
+              <div class="eb-rating eb-rating-large">★★★★★ <span>5.0</span></div>
+              <p>
+                “The DJ had everyone on the dance floor. Music selection was perfect for our crowd.”
+              </p>
+            </article>
+
+            <article class="glass-card eb-review-card">
+              <div class="eb-review-header">
+                <div class="eb-review-avatar avatar-2"></div>
+                <div>
+                  <h3>Arjun M.</h3>
+                  <p>Corporate · Live Wire Band</p>
+                </div>
+              </div>
+              <div class="eb-rating eb-rating-large">★★★★☆ <span>4.8</span></div>
+              <p>
+                “Live band was a hit at our gala. Professional and great repertoire.”
+              </p>
+            </article>
+
+            <article class="glass-card eb-review-card">
+              <div class="eb-review-header">
+                <div class="eb-review-avatar avatar-3"></div>
+                <div>
+                  <h3>Neha S.</h3>
+                  <p>Birthday · Party Starters</p>
+                </div>
+              </div>
+              <div class="eb-rating eb-rating-large">★★★★★ <span>5.0</span></div>
+              <p>
+                “Best party ever! The energy they brought was incredible.”
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="eb-footer">
+      <div class="eb-footer-inner">
+        <div class="eb-footer-column">
+          <a href="index.html" class="eb-logo">
+            <div class="eb-logo-mark">EB</div>
+            <div class="eb-logo-text">
+              <span class="eb-logo-title">EventBridge</span>
+              <span class="eb-logo-subtitle">Event Marketplace</span>
+            </div>
+          </a>
+          <p>
+            EventBridge connects hosts with trusted event vendors for memorable experiences.
+          </p>
+        </div>
+
+        <div class="eb-footer-column">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#reviews">Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="eb-footer-column">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="category.html">Decorations</a></li>
+            <li><a href="category-event-planning.html">Event Planning</a></li>
+            <li><a href="category-catering.html">Catering &amp; Food</a></li>
+            <li><a href="category-photography.html">Photography</a></li>
+            <li><a href="category-entertainment.html">Entertainment</a></li>
+            <li><a href="category-venues.html">Venues</a></li>
+            <li><a href="category-equipment.html">Equipment Rentals</a></li>
+            <li><a href="category-cakes.html">Cakes &amp; Invitations</a></li>
+          </ul>
+        </div>
+
+        <div class="eb-footer-column">
+          <h4>Contact</h4>
+          <ul class="eb-footer-contact">
+            <li>Email: hello@eventbridge.io</li>
+            <li>Phone: +91 98765 43210</li>
+            <li>Mon–Fri · 9:00 AM – 7:00 PM</li>
+          </ul>
+          <div class="eb-footer-social">
+            <button type="button" aria-label="Facebook">f</button>
+            <button type="button" aria-label="Instagram">in</button>
+            <button type="button" aria-label="Twitter">x</button>
+          </div>
+        </div>
+      </div>
+      <div class="eb-footer-bottom">
+        <p>© <span id="year"></span> EventBridge. All rights reserved.</p>
+        <div class="eb-footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Support</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
